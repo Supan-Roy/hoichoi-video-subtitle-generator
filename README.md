@@ -209,6 +209,7 @@ translation_quality:
 | `guj` | Gujarati | AI transcription/translation |
 | `kan` | Kannada | AI transcription/translation |
 | `mal` | Malayalam | AI transcription/translation |
+| `ori` | Odia | AI transcription/translation |
 | `pun` | Punjabi | AI transcription/translation |
 | `urd` | Urdu | AI transcription/translation |
 
